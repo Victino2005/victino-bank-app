@@ -19,7 +19,7 @@ body {
 }
 
 .container {
-  width: min(100%, 37.5rem);
+  width: min(100%, 25rem);
   min-height: 100vh;
   margin-inline: auto;
   background-color: whitesmoke ;
@@ -104,6 +104,7 @@ input[type="checkbox"]:checked::after {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 0.75rem;
 }
 
 .terms-and-condition {
